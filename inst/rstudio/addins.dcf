@@ -1,0 +1,19 @@
+Name: View PDF
+Description: Open a PDF file in the tabbed Viewer pane
+Binding: view_pdf
+Interactive: true
+
+Name: View PDF Tabs
+Description: Open the tabbed PDF viewer in the Viewer pane
+Binding: view_pdfs
+Interactive: true
+
+Name: Add PDF Tab
+Description: Add another PDF tab to the tabbed Viewer pane
+Binding: add_pdf_tab
+Interactive: true
+
+Name: View Last PDF
+Description: Reopen the most recently viewed PDF in the tabbed Viewer pane
+Binding: view_last_pdf
+Interactive: false

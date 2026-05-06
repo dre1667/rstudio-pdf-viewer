@@ -1,0 +1,5 @@
+export(add_pdf_tab)
+export(view_last_pdf)
+export(view_pdf)
+export(view_pdf_tabs_addin)
+export(view_pdfs)

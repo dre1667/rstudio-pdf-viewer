@@ -1,0 +1,18 @@
+Package: pdfviewer
+Title: Tabbed PDF Viewer for RStudio
+Version: 0.1.0
+Authors@R: person(given = "dre1667", role = c("aut", "cre"), email = "noreply@example.com")
+Author: dre1667 [aut, cre]
+Maintainer: dre1667 <noreply@example.com>
+Description: Opens PDFs in RStudio's Viewer pane using Mozilla PDF.js. Provides
+    a tabbed shell for working with multiple PDFs while preserving PDF.js search,
+    text selection, thumbnails, outline, zoom, and page navigation.
+License: MIT + file LICENSE
+URL: https://github.com/dre1667/rstudio-pdf-viewer
+BugReports: https://github.com/dre1667/rstudio-pdf-viewer/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports:
+    jsonlite,
+    rstudioapi
